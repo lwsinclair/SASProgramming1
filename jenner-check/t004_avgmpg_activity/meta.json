@@ -1,0 +1,8 @@
+{
+  "bundle": "t004_avgmpg_activity",
+  "source_file": "EPG1V2_EG/activities/p101a03.sas",
+  "source_blob_sha": "ac1c001c06431799c2eafc393f81798ba794c8d7",
+  "source_commit": "cd9bc18b09808f3482ef09d9819d117d584991bb",
+  "tier": "real_data",
+  "notes": "Activity p101a03: DATA step computing AvgMPG=mean(mpg_city,mpg_highway) then PROC PRINT/MEANS with WHERE and CLASS; sashelp.cars; no edits needed"
+}

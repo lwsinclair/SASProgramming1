@@ -1,0 +1,8 @@
+{
+  "bundle": "t005_freq_nlevels_sashelp_heart",
+  "source_file": "EPG1V2_EG/demos/p105d02.sas",
+  "source_blob_sha": "33e4aef46edd5fb4dca72d474696c87eae5a5ce0",
+  "source_commit": "cd9bc18b09808f3482ef09d9819d117d584991bb",
+  "tier": "real_data",
+  "notes": "Demo p105d02: PROC FREQ with ORDER=FREQ NLEVELS NOCUM PLOTS=FREQPLOT on sashelp.heart; first sashelp section only (pg1.storm_final section skipped); ODS Graphics on"
+}

@@ -1,0 +1,8 @@
+{
+  "bundle": "t007_macro_storm_mock_data",
+  "source_file": "EPG1V2_EG/demos/p103d03.sas",
+  "source_blob_sha": "a84877c977daee9816e197735309d8ca418a81fb",
+  "source_commit": "cd9bc18b09808f3482ef09d9819d117d584991bb",
+  "tier": "real_data",
+  "notes": "Demo p103d03 macro version with pg1.storm_summary pattern: mock storm data (10 rows covering NA/WP/SI/NI basins) substituted for external pg1 library; exercises %let WindSpeed/BasinCode/Date macro filter pattern verbatim"
+}

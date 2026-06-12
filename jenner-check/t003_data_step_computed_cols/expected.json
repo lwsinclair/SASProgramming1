@@ -1,0 +1,20 @@
+{
+  "_captured_at": "2026-06-12T16:50:58Z",
+  "_captured_run_id": "r_019ebcbc04f87dd096b1203661745945",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: PROC PRINT data=cars_new",
+    "NOTE: PROC PRINT completed: 10 observations printed, 6 variables",
+    "NOTE: PROC MEANS",
+    "NOTE: PROC MEANS statement used."
+  ],
+  "log_does_not_contain": [
+    "ERROR:",
+    "[JENNER-ERROR"
+  ],
+  "diagnostics": {
+    "parse_warnings": [],
+    "runtime_warnings": []
+  }
+}

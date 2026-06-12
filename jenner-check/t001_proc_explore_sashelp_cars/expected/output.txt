@@ -1,0 +1,47 @@
+
+  Obs       MAKE           MODEL   TYPE   MSRP
+-----  ---------  --------------  -----  -----
+    1  Acura      MDX             SUV    36945
+    2  Acura      RSX Type S 2dr  Sedan  23820
+    3  Acura      TSX 4dr         Sedan  26990
+    4  Acura      TL 4dr          Sedan  33195
+    5  BMW        325Ci 2dr       Sedan  30795
+    6  BMW        X5 4.4i         SUV    52195
+    7  Chevrolet  Cavalier 4dr    Sedan  14610
+    8  Ford       Focus LX 4dr    Sedan  13005
+    9  Honda      Accord LX 4dr   Sedan  20140
+   10  Honda      Civic DX 4dr    Sedan  13760
+
+... 2 more observations (showing 10 of 12)
+
+                                                  The MEANS Procedure
+
+ Variable                        N            Mean        Std Dev         Minimum         Maximum
+ ------------------------------------------------------------------------------------------------
+ Engine size (liters)           12       2.5416667      0.7879298       1.7000000       4.4000000
+ Maximum horsepower             12     189.6666667     65.9191424     115.0000000     325.0000000
+ City miles per gallon          12      23.8333333      5.1669110      16.0000000      32.0000000
+ Highway miles per gallon       12      31.6666667      5.7260701      22.0000000      40.0000000
+ ------------------------------------------------------------------------------------------------
+
+                                                   The FREQ Procedure
+
+                                              Cumulative    Cumulative
+Region of origin    Frequency    Percent     Frequency      Percent
+-------------------------------------------------------------------------
+Asia                        8     66.67            8        66.67
+Europe                      2     16.67           10        83.33
+USA                         2     16.67           12       100.00
+
+                                          Cumulative    Cumulative
+Vehicle type    Frequency    Percent     Frequency      Percent
+---------------------------------------------------------------------
+SUV                     2     16.67            2        16.67
+Sedan                  10     83.33           12       100.00
+
+                                              Cumulative    Cumulative
+Drive train type    Frequency    Percent     Frequency      Percent
+-------------------------------------------------------------------------
+All                         2     16.67            2        16.67
+Front                       9     75.00           11        91.67
+Rear                        1      8.33           12       100.00

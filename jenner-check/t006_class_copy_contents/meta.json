@@ -1,0 +1,8 @@
+{
+  "bundle": "t006_class_copy_contents",
+  "source_file": "EPG1V2_EG/demos/p102d01.sas",
+  "source_blob_sha": "fb8a2c958ec1a8d2a1657e51b0888317d317d063",
+  "source_commit": "cd9bc18b09808f3482ef09d9819d117d584991bb",
+  "tier": "real_data",
+  "notes": "Demo p102d01: DATA step copying sashelp.class to work table; removed libname out (external path) since core lesson is about Work vs permanent libraries; added PROC PRINT/CONTENTS to show the copy"
+}

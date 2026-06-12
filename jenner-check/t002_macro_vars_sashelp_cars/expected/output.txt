@@ -1,0 +1,27 @@
+
+  Obs  TYPE   MAKE    MODEL   MSRP
+-----  ----  -----  -------  -----
+    1  SUV   Acura  MDX      36945
+    2  SUV   BMW    X5 4.4i  52195
+
+                                                  The MEANS Procedure
+
+ Variable                                   N              Mean           Std Dev           Minimum           Maximum
+ --------------------------------------------------------------------------------------------------------------------
+ Manufacturer suggested retail price        2     44570.0000000     10783.3784131     36945.0000000     52195.0000000
+ Highway miles per gallon                   2        22.5000000         0.7071068        22.0000000        23.0000000
+ --------------------------------------------------------------------------------------------------------------------
+
+                                                   The FREQ Procedure
+
+                                              Cumulative    Cumulative
+Region of origin    Frequency    Percent     Frequency      Percent
+-------------------------------------------------------------------------
+Asia                        1     50.00            1        50.00
+Europe                      1     50.00            2       100.00
+
+                                          Cumulative    Cumulative
+Manufacturer    Frequency    Percent     Frequency      Percent
+---------------------------------------------------------------------
+Acura                   1     50.00            1        50.00
+BMW                     1     50.00            2       100.00

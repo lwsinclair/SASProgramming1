@@ -1,0 +1,8 @@
+{
+  "bundle": "t002_macro_vars_sashelp_cars",
+  "source_file": "EPG1V2_EG/demos/p103d03.sas",
+  "source_blob_sha": "a84877c977daee9816e197735309d8ca418a81fb",
+  "source_commit": "cd9bc18b09808f3482ef09d9819d117d584991bb",
+  "tier": "real_data",
+  "notes": "Demo p103d03: macro variables %let CarType=SUV with sashelp.cars; added options obs=max to avoid WHERE-before-filter truncation; SUV substituted for Wagon (same pattern, Wagon appears beyond obs=100)"
+}

@@ -1,0 +1,8 @@
+{
+  "bundle": "t001_proc_explore_sashelp_cars",
+  "source_file": "EPG1V2_EG/demos/p103d01.sas",
+  "source_blob_sha": "a07c51d935ed6289cbf379a10ede01a889aab3ad",
+  "source_commit": "cd9bc18b09808f3482ef09d9819d117d584991bb",
+  "tier": "real_data",
+  "notes": "Demo p103d01: PROC PRINT/MEANS/FREQ on sashelp.cars; first sashelp section only (pg1.storm_summary section skipped); no data substitution needed"
+}

@@ -1,0 +1,8 @@
+{
+  "bundle": "t003_data_step_computed_cols",
+  "source_file": "EPG1V2_EG/demos/p104d02.sas",
+  "source_blob_sha": "88a849ad760f95f0bac917b59b026250ac5a529f",
+  "source_commit": "cd9bc18b09808f3482ef09d9819d117d584991bb",
+  "tier": "real_data",
+  "notes": "Demo p104d02: DATA step creating Profit=MSRP-Invoice computed column on non-US cars; sashelp.cars; added proc print/means to show results"
+}
